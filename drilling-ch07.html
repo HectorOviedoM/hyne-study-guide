@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ch 7 Drilling Fluids — Héctor Oviedo Study Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-book="drilling">
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand-row"><a class="back-link" href="drilling.html">Back</a>
+      <a class="site-brand" href="index.html">Héctor Oviedo Study Guide</a></div>
+      <div class="search-wrap">
+        <label for="site-search">Search</label>
+        <input type="search" id="site-search" placeholder="Filter topics…" autocomplete="off">
+      </div>
+    </div>
+  <nav class="book-nav" aria-label="Books">
+        <a href="hyne.html" data-book="hyne">Hyne</a>
+        <a href="logging.html" data-book="logging">Well Logging</a>
+        <a href="drilling.html" data-book="drilling">Drilling Technology</a>
+  </nav>
+  <nav class="chapter-bar" aria-label="Drilling Technology chapters">
+        <a href="drilling-ch01.html">Ch 1</a>
+        <a href="drilling-ch02.html">Ch 2</a>
+        <a href="drilling-ch03.html">Ch 3</a>
+        <a href="drilling-ch04.html">Ch 4</a>
+        <a href="drilling-ch05.html">Ch 5</a>
+        <a href="drilling-ch06.html">Ch 6</a>
+        <a href="drilling-ch07.html">Ch 7</a>
+        <a href="drilling-ch08.html">Ch 8</a>
+        <a href="drilling-ch09.html">Ch 9</a>
+        <a href="drilling-ch10.html">Ch 10</a>
+        <a href="drilling-ch11.html">Ch 11</a>
+        <a href="drilling-ch12.html">Ch 12</a>
+        <a href="drilling-ch13.html">Ch 13</a>
+        <a href="drilling-ch14.html">Ch 14</a>
+        <a href="drilling-ch15.html">Ch 15</a>
+  </nav>
+</header>
+  <div class="chapter-layout">
+<aside class="toc-aside" aria-label="On this page"><h2>On this page</h2>
+<ol>
+  <li><a href="#why">Why this matters</a></li>
+  <li><a href="#functions-of-drilling-fluid">Functions of the Drilling Fluid</a></li>
+  <li><a href="#basic-mud-classifications">Basic Mud Classifications</a></li>
+  <li><a href="#designing-the-drilling-fluid">Designing the Drilling Fluid</a></li>
+  <li><a href="#data-automation">Why it matters for data / automation</a></li>
+  <li><a href="#key-terms">Glossary of terms</a></li>
+  <li><a href="#takeaways">Key takeaways</a></li>
+</ol>
+</aside>
+<main class="chapter-main">
+
+<h1>Ch 7 · Drilling Fluids</h1>
+<p class="why-matters" id="why">Drilling fluid is the lifeblood of the well—choosing the cheapest mud per barrel instead of the technically right system routinely causes wellbore collapse, stuck pipe, and permanent reservoir damage.</p>
+
+<h2 id="functions-of-drilling-fluid">Functions of the Drilling Fluid</h2>
+
+<p>A drilling fluid (mud) must simultaneously perform competing jobs, requiring careful engineering compromise:</p>
+<ul>
+  <li>Control formation pore pressures (primary well control) and mechanically stabilize the wellbore.</li>
+  <li>Minimize reservoir formation damage.</li>
+  <li>Clean cuttings from beneath the bit, carry them to surface while circulating, suspend them when pumps stop, and release them at the surface solids-control equipment.</li>
+  <li>Cool and lubricate the bit and drillstring.</li>
+  <li>Allow circulation and pipe movement without fracturing weak formations.</li>
+  <li>Tolerate downhole contaminants and high temperatures without degrading.</li>
+</ul>
+
+<h2 id="basic-mud-classifications">Basic Mud Classifications</h2>
+
+<p>Drilling fluids are grouped into seven classes by their <strong>continuous phase</strong> (the main carrying fluid) and key additives:</p>
+<table>
+  <thead><tr><th>Mud Class</th><th>Continuous Phase &amp; Composition</th><th>Typical Use &amp; Key Notes</th></tr></thead>
+  <tbody>
+    <tr><td>1. Dispersed water-based mud</td><td>Water + dispersed clays (e.g., <strong>bentonite</strong> / montmorillonite, ~800 m²/g surface area when dispersed)</td><td>Builds viscosity cheaply; alkalis increase water polarity and clay dispersion, which can also swell drilled reactive shales.</td></tr>
+    <tr><td>2. Nondispersed (polymer) water-based mud</td><td>Water + natural (starch) or synthetic <strong>polymers</strong></td><td>Polymers wrap/encapsulate clay platelets via electrostatic charges to inhibit swelling, build viscosity/gel strength, and cut fluid loss.</td></tr>
+    <tr><td>3. Solids-free brines</td><td>Water + dissolved heavy salts (up to 1.07 psi/ft / 2.47 SG); optional acid-soluble CaCO3/FeCO3</td><td>Drilling/completing pay zones without permanent plugging; watch for divalent-brine CO2 scale, iron precipitation (ZnBr2), and corrosion.</td></tr>
+    <tr><td>4. Oil muds</td><td>Oil continuous phase with ≤10% water</td><td>Isolates water from reactive shales and salts; lubricates and prevents corrosion; expensive and environmentally regulated.</td></tr>
+    <tr><td>5. Invert oil emulsion muds (IOEM)</td><td>Oil continuous phase with &gt;10% emulsified brine droplets coated by <strong>emulsifiers</strong> (surfactants)</td><td>Same shale/salt protection as all-oil mud, with extra rheological versatility; modern bases replace toxic diesel/crude with synthetic oils.</td></tr>
+    <tr><td>6. Air drilling</td><td>Compressed air</td><td>Hard, dry, stable formations with zero water/oil influx risk (e.g., dry geothermal or dry gas zones).</td></tr>
+    <tr><td>7. Aerated &amp; foamed muds</td><td>Mud + injected air (≤~2,800 ft) or stable foam (2%–15% liquid)</td><td>Prevents lost circulation, boosts ROP, cuts differential sticking and formation damage; foam has superior cuttings lift but breaks down on oil/saltwater influx.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="designing-the-drilling-fluid">Designing the Drilling Fluid</h2>
+
+<p>Engineers select the lowest <em>overall well cost</em> system among technically viable options—never just the cheapest barrel price—and prioritize zero permanent productivity loss inside the reservoir.</p>
+<h3>Mud physical properties</h3>
+<ul>
+  <li><strong>Density (mud weight)</strong>: lower limit = pore pressure + safety margin (or higher if needed for mechanical wellbore support). Upper limit is capped by formation fracture (hydrostatic + annular circulating pressure losses), shrinking MAASP, chip hold down, higher sticking risk, micro-fractured shale instability, and excess solids. Target stays near the safe lower end.</li>
+  <li><strong>Fluid loss</strong>: measured via a 100-psi, 30-minute <strong>filter press</strong> test (filtrate volume + filter-cake thickness in 1/32&quot; and texture). Ideal mud builds a thin, tough, impermeable <strong>wall cake</strong> quickly; thick sticky cakes cause <strong>differential sticking</strong>.</li>
+  <li><strong>Sand content</strong>: measured with a 200-mesh sieve; abrasive sand wears pumps and valves and must be minimized by solids control.</li>
+  <li><strong>Rheology</strong>: governs circulating pressures, <strong>surge pressure</strong> (lowering pipe too fast, risking fracture), <strong>swab pressure</strong> (pulling pipe too fast, risking a kick), hole cleaning, and <strong>flow regimes</strong>: <strong>plug flow</strong> (uniform slow flow), <strong>laminar flow</strong> (fast center, slow edges—poor cleaning), and <strong>turbulent flow</strong> (chaotic eddies—best hole cleaning).</li>
+</ul>
+<h3>Mud chemical properties</h3>
+<ul>
+  <li><strong>Reactive shales</strong>: controlled with oil-based/invert muds, <strong>KCl</strong> (smaller potassium ions replace sodium ions and shrink clay), encapsulating polymers, or high-pH (&gt;10) <strong>soluble silicates</strong> that precipitate inside pores to seal and harden clay.</li>
+  <li><strong>Salts</strong>: require oil-based mud, NaCl-saturated mud, or custom mixed-salt muds for soluble K/Mg evaporites.</li>
+  <li><strong>Reservoir damage</strong>: prevent filtrate invasion and use non-damaging filtrates plus acid-soluble bridging solids (CaCO3) so fines, precipitates, emulsions, or clay swelling do not permanently choke production.</li>
+  <li><strong>Corrosion &amp; H2S</strong>: oil muds oil-wet steel against CO2/H2S/H2O corrosion (vital because annulus mud stays for the life of the well). For anticipated <strong>H2S</strong>, excess alkaline <strong>lime</strong> neutralizes acid gas; once H2S is confirmed, <strong>zinc oxide (ZnO)</strong> (~2 lb/bbl) scavenges it into stable zinc sulfide (not added beforehand so slow H2S entry isn&#x27;t masked).</li>
+</ul>
+
+<aside class="callout callout-witsml" id="data-automation" role="note">
+  <p class="label">Why it matters for data / automation (added note)</p>
+  <ul>
+    <li>Real-time Equivalent Circulating Density (ECD = hydrostatic + annular friction) and automated surge/swab calculators directly operationalize mud density and rheology limits during tripping and drilling.</li>
+    <li>Inline automated mud sensors (continuous density, Marsh funnel/viscometer rheology, electrical stability for invert emulsions, and H2S gas/sulfide monitors) are replacing periodic manual mud-lab checks in modern automated rigs.</li>
+    <li>Joining mud-report chemical logs with well-completion productivity and caliper washout logs in a data platform lets operators quantify the true ROI of premium mud systems.</li>
+  </ul>
+</aside>
+
+<section class="key-terms" id="key-terms">
+  <h2>Glossary of terms</h2>
+  <dl>
+    <dt>Continuous phase</dt><dd>The base liquid (water, oil, or air) into which all other drilling-fluid components are mixed.</dd>
+    <dt>Bentonite</dt><dd>Commercial montmorillonite clay added to water-based muds to build viscosity and gel strength.</dd>
+    <dt>Invert oil emulsion mud (IOEM)</dt><dd>An oil-continuous mud containing &gt;10% water/brine suspended as tiny droplets via chemical emulsifiers.</dd>
+    <dt>Filtrate &amp; wall cake</dt><dd>Filtrate is the liquid fraction forced out of mud into permeable rock; wall (filter) cake is the layer of mud solids plastered on the borehole face.</dd>
+    <dt>Differential sticking</dt><dd>Sticking caused when mud overbalance presses a stationary drillstring into a thick filter cake opposite a permeable formation.</dd>
+    <dt>Rheology</dt><dd>The science of fluid flow and deformation, governing viscosity, gelation, circulating pressures, and hole cleaning.</dd>
+    <dt>Surge &amp; swab pressures</dt><dd>Temporary pressure increases (surge) when running pipe in and pressure drops (swab) when pulling pipe out.</dd>
+    <dt>Flow regimes (plug, laminar, turbulent)</dt><dd>Modes of fluid motion in pipe/annulus; turbulent flow has chaotic eddies that provide the best hole cleaning.</dd>
+  </dl>
+</section>
+
+<section class="learning-goals" id="takeaways">
+  <h2>Key takeaways</h2>
+  <ul>
+    <li>Drilling fluid must balance conflicting jobs—well control, hole stability, cuttings lift, cooling, and zero reservoir damage—so never buy mud purely on lowest cost per barrel.</li>
+    <li>The seven mud classes span dispersed/polymer water muds, solids-free brines, oil/invert emulsions, air, and aerated/foam systems.</li>
+    <li>Mud weight must stay inside the safe window between pore pressure/wellbore stability (minimum) and formation fracture/MAASP/sticking limits (maximum).</li>
+    <li>Good fluid-loss control creates a thin, tough wall cake; proper rheology manages surge/swab pressures and promotes efficient hole cleaning.</li>
+    <li>Shale hydration is fought with oil muds, KCl, polymers, or silicates; H2S is buffered with lime and scavenged with ZnO once detected.</li>
+  </ul>
+</section>
+
+<nav class="chapter-nav" aria-label="Chapter navigation"><a class="prev" href="drilling-ch06.html"><span class="label">Previous</span>Ch 6 · Drill Bits</a><a class="next" href="drilling-ch08.html"><span class="label">Next</span>Ch 8 · Directional and Horizontal Drilling</a></nav>
+  </main>
+</div>
+  <footer class="site-footer"><p>Personal study summary rewritten in English from Steve Devereux, <em>Drilling Technology in Nontechnical Language</em> (2nd ed., PennWell 2012). Original book figures are not reproduced. Not a substitute for the book.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>

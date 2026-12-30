@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ch 11 Well Control — Héctor Oviedo Study Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-book="drilling">
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand-row"><a class="back-link" href="drilling.html">Back</a>
+      <a class="site-brand" href="index.html">Héctor Oviedo Study Guide</a></div>
+      <div class="search-wrap">
+        <label for="site-search">Search</label>
+        <input type="search" id="site-search" placeholder="Filter topics…" autocomplete="off">
+      </div>
+    </div>
+  <nav class="book-nav" aria-label="Books">
+        <a href="hyne.html" data-book="hyne">Hyne</a>
+        <a href="logging.html" data-book="logging">Well Logging</a>
+        <a href="drilling.html" data-book="drilling">Drilling Technology</a>
+  </nav>
+  <nav class="chapter-bar" aria-label="Drilling Technology chapters">
+        <a href="drilling-ch01.html">Ch 1</a>
+        <a href="drilling-ch02.html">Ch 2</a>
+        <a href="drilling-ch03.html">Ch 3</a>
+        <a href="drilling-ch04.html">Ch 4</a>
+        <a href="drilling-ch05.html">Ch 5</a>
+        <a href="drilling-ch06.html">Ch 6</a>
+        <a href="drilling-ch07.html">Ch 7</a>
+        <a href="drilling-ch08.html">Ch 8</a>
+        <a href="drilling-ch09.html">Ch 9</a>
+        <a href="drilling-ch10.html">Ch 10</a>
+        <a href="drilling-ch11.html">Ch 11</a>
+        <a href="drilling-ch12.html">Ch 12</a>
+        <a href="drilling-ch13.html">Ch 13</a>
+        <a href="drilling-ch14.html">Ch 14</a>
+        <a href="drilling-ch15.html">Ch 15</a>
+  </nav>
+</header>
+  <div class="chapter-layout">
+<aside class="toc-aside" aria-label="On this page"><h2>On this page</h2>
+<ol>
+  <li><a href="#why">Why this matters</a></li>
+  <li><a href="#three-levels">Primary, Secondary, and Tertiary Well Control</a></li>
+  <li><a href="#bop-stack">Blowout Preventer Stack</a></li>
+  <li><a href="#kick-detection">Kick Detection Equipment</a></li>
+  <li><a href="#killing-the-well">Killing the Well</a></li>
+  <li><a href="#shallow-gas">Shallow Gas</a></li>
+  <li><a href="#special-well-control">Special Well Control Considerations &amp; Certification</a></li>
+  <li><a href="#data-automation">Why it matters for data / automation</a></li>
+  <li><a href="#key-terms">Glossary of terms</a></li>
+  <li><a href="#takeaways">Key takeaways</a></li>
+</ol>
+</aside>
+<main class="chapter-main">
+
+<h1>Ch 11 · Well Control</h1>
+<p class="why-matters" id="why">Well control is the single highest-stakes discipline on a drilling rig—where early sensor detection, rapid shut-in, and exact pressure calculations prevent catastrophic blowouts.</p>
+
+<h2 id="three-levels">Primary, Secondary, and Tertiary Well Control</h2>
+
+<ul>
+  <li><strong>Primary well control</strong>: keeping mud hydrostatic pressure greater than formation pore pressure at all exposed depths. Primary control is lost for four main reasons: (1) drilling into an unexpected overpressured zone, (2) lost circulation dropping the annular mud level, (3) failing to fill the hole while pulling pipe out, or (4) <strong>swabbing</strong> fluids in by pulling pipe too fast.</li>
+  <li><strong>Secondary well control</strong>: closing the <strong>BOP</strong> to seal the annulus so pressure builds until <code>Mud hydrostatic + Surface pressure = Formation pore pressure</code>, then circulating out the influx and replacing mud with heavier kill mud.</li>
+  <li><strong>Tertiary well control</strong>: emergency downhole plugging when BOPs fail or the hole fractures (risking an underground/surface blowout)—pumping cement or a <strong>barite plug</strong> (heavy barite slurry that settles rapidly once pumping stops to form an impermeable mass, though stopping inside the pipe will plug the drillstring).</li>
+</ul>
+
+<h2 id="bop-stack">Blowout Preventer Stack</h2>
+
+<p>Installed atop surface casing on every well, a BOP stack combines two preventer families (typically ≥1 annular above 2–4 higher-rated rams, with blind/shear rams below pipe rams so upper leaks can be repaired):</p>
+<ul>
+  <li><strong>Bag-type (annular) preventer</strong>: hydraulic piston compresses a conical rubber <strong>packing</strong> inward to seal around any pipe, tool joint, square kelly, or open hole. Also allows <strong>stripping</strong>—slowly moving pipe in/out under pressure by easing closing pressure (~800 psi nominal) for slight mud lubrication and greasing tool joints.</li>
+  <li><strong>Ram-type preventers</strong>: heavy steel rams closing at ~1,500 psi hydraulic pressure—<strong>fixed pipe rams</strong> (one OD), <strong>variable bore rams</strong> (range of round ODs), <strong>blind rams</strong> (open hole), <strong>blind-shear rams</strong> (cut drillpipe and seal), and <strong>casing shear rams</strong> (subsea stacks—cut heavy casing for emergency disconnect, backed up by blind-shear rams).</li>
+</ul>
+<p>Below the rams sit <strong>side outlets</strong>: the <strong>kill line</strong> (pumping into the annulus) and <strong>choke line</strong> (routing annular returns through tungsten-carbide-lined <strong>choke valves</strong> that hold controlled backpressure while resisting abrasive mud erosion). <strong>BOP control systems</strong> store hydraulic fluid under 3,000 psi nitrogen accumulator bottles backed by dual air- and electric-driven pumps. <strong>Subsea BOPs</strong> exhaust biodegradable water-soluble hydraulic fluid to the sea, add hydraulic latches at both wellhead and riser, and disconnect if the riser flex-joint angle exceeds ~5°.</p>
+
+<h2 id="kick-detection">Kick Detection Equipment</h2>
+
+<p>Two primary surface instruments provide direct kick confirmation: the <strong>flow indicator</strong> (a paddle in the return flowline that usually gives the <em>first</em> warning—though prone to debris false alarms) and the <strong>pit volume totalizer (PVT)</strong> (detecting an unexplained gain in active mud volume). On land/normal wells, the driller stops drilling, picks up off bottom, shuts off pumps, performs a visual <strong>flow check</strong> at the rotary table, and immediately shuts in the BOP if flow continues.</p>
+
+<h2 id="killing-the-well">Killing the Well</h2>
+
+<p>Once shut in and stabilized, the clean mud inside the drillpipe gives true formation pressure: <code>BHP = Drillpipe Hydrostatic + Shut-in Drillpipe Pressure (Pdp)</code>. The higher <strong>shut-in casing (annulus) pressure</strong> reflects lighter influx in the annulus; combining pit gain, annular geometry, and the pressure difference identifies the influx gradient (~0.1 psi/ft = <strong>gas</strong>, 0.3–0.4 = oil, ~0.47 = saltwater). Gas is most dangerous because it expands as it rises (<strong>Boyle&#x27;s law</strong>: pressure × volume = constant); blocking expansion fractures the well.</p>
+<p>During a kill, the choke operator holds bottomhole pressure constant—too low admits more influx; too high fractures a weak formation, causing a dangerous <strong>internal blowout</strong>. Two classic methods:</p>
+<ul>
+  <li><strong>Wait and Weight (Balanced) method</strong>: weight active mud to kill density <code>ρ2 = BHP / TVD</code> first, compute new slow circulating pressure <code>PC2 = PC1 × (ρ2 / ρ1)</code>, then pump kill mud in one circulation—stepping drillpipe pressure down linearly from Initial Circulating Pressure (<code>PC1 + Pdp</code>) to Final Circulating Pressure (<code>PC2</code>) during Phase 1 (surface to bit), then holding <code>PC2</code> constant while circulating the gas out (choke pressure peaks when gas reaches the choke).</li>
+  <li><strong>Driller&#x27;s method</strong>: two circulations—first circulate out the influx with original mud (holding <code>PC1</code> constant), then circulate kill mud in (useful in deviated/horizontal wells where Phase 1 is nonlinear, or for swabbed kicks needing no extra mud weight). Other specialized methods include volumetric, stripping, and bullheading.</li>
+</ul>
+
+<h2 id="shallow-gas">Shallow Gas</h2>
+
+<p>Because shallow formations are too weak to shut in, <strong>shallow gas</strong> is managed via prevention and a <strong>diverter</strong> (a large bag preventer with ≤12&quot; downwind vent lines) rather than a BOP. A <strong>dynamic kill</strong> (pumping heavy viscous mud at maximum rate to build annular friction pressure) only works within seconds in a small, tight hole before sandblasting gas enlarges the hole or erodes the diverter. On floating rigs, riserless surface drilling vents gas safely to the sea (or uses a seabed diverter with shear rams) so the rig can drop pipe and move upwind.</p>
+
+<h2 id="special-well-control">Special Well Control Considerations &amp; Certification</h2>
+
+<ul>
+  <li><strong>HPHT wells</strong> (&gt;10,000 psi wellhead pressure, &gt;150°C undisturbed BHT): narrow pore-to-fracture margins mean tiny <strong>kick tolerance</strong>—crews shut in immediately on any kick sign without a flow check. Above ~6,000 psi, gas dissolves completely into oil-based mud and later flashes out violently up the annulus; rapid gas expansion across the choke causes sub-freezing cooling (requiring choke-manifold derating and <strong>glycol</strong> injection to prevent ice-like <strong>hydrate</strong> plugs).</li>
+  <li><strong>Relief wells</strong>: when a blowout damages the wellhead, a directional rig spuds ~1,000 ft away, parallels the blowing well using wireline electromagnetic <strong>ranging tools</strong> (~15 m range) to locate its casing/drillstring, intercepts at ~10°, and pumps heavy kill mud from below.</li>
+  <li><strong>Underbalanced drilling (UBD)</strong>: intentionally drilling with mud hydrostatic below pore pressure (using a <strong>rotating control head</strong> atop the BOP to seal around rotating pipe) so the reservoir flows continuously while drilling—eliminating formation damage (some Austin Chalk horizontals pay for themselves before reaching TD).</li>
+  <li><strong>Certification</strong>: regulators require rig supervisors to pass theory and simulator-based well-control exams every <strong>two years</strong> so skills stay sharp despite rare real-world kicks.</li>
+</ul>
+
+<aside class="callout callout-witsml" id="data-automation" role="note">
+  <p class="label">Why it matters for data / automation (added note)</p>
+  <ul>
+    <li>Automated early kick-detection algorithms (comparing Coriolis mass flow-in vs. flow-out, pit-volume trends, standpipe pressure, and downhole PWD) outperform traditional debris-prone flowline paddles—critical in narrow-margin HPHT wells.</li>
+    <li>Managed Pressure Drilling (MPD) and automated choke-control systems use real-time hydraulic models to hold bottomhole pressure constant automatically during drilling, connections, and well kills.</li>
+    <li>Digital kill-sheet calculators integrated with live WITSML pump-stroke and pressure feeds eliminate manual arithmetic errors under high-stress well-control emergencies.</li>
+  </ul>
+</aside>
+
+<section class="key-terms" id="key-terms">
+  <h2>Glossary of terms</h2>
+  <dl>
+    <dt>Primary / Secondary / Tertiary well control</dt><dd>Respectively: mud hydrostatic overbalance; closing the BOP and circulating a kill; emergency downhole plugging (cement or barite plug).</dd>
+    <dt>Stripping</dt><dd>Moving drillpipe into or out of a pressurized well through a closed annular preventer.</dd>
+    <dt>Choke valve</dt><dd>An erosion-resistant variable orifice on the choke manifold that holds controlled backpressure on the annulus during a kill.</dd>
+    <dt>Boyle&#x27;s law</dt><dd>At constant temperature, gas pressure and volume are inversely proportional—causing rising gas kicks to expand dramatically.</dd>
+    <dt>Internal blowout</dt><dd>An uncontrolled underground flow when a kicking formation drives fluid into a shallower fractured weak zone.</dd>
+    <dt>Wait and Weight vs. Driller&#x27;s method</dt><dd>Wait and Weight kills in one circulation after weighting up mud; Driller&#x27;s method circulates influx out first, then pumps kill mud in a second circulation.</dd>
+    <dt>Hydrates</dt><dd>Ice-like gas-water solids that form under high pressure and low temperature (e.g., downstream of an HPHT choke) and can plug kill lines; prevented with glycol.</dd>
+    <dt>Rotating control head</dt><dd>A pressure-sealing device atop the BOP that seals around rotating/moving drillpipe during underbalanced or managed-pressure drilling.</dd>
+  </dl>
+</section>
+
+<section class="learning-goals" id="takeaways">
+  <h2>Key takeaways</h2>
+  <ul>
+    <li>Primary well control relies on mud hydrostatic pressure exceeding pore pressure; losing it (via overpressure, losses, poor hole fill, or swabbing) triggers secondary BOP shut-in.</li>
+    <li>A BOP stack pairs a versatile annular preventer with higher-rated pipe and blind/shear rams, backed by nitrogen accumulators and erosion-resistant choke valves.</li>
+    <li>Shut-in drillpipe pressure gives true formation pressure; shut-in annulus pressure and pit gain reveal whether the influx is expanding gas, oil, or saltwater.</li>
+    <li>Successful kills (Wait-and-Weight or Driller&#x27;s method) hold bottomhole pressure constant via the choke—neither admitting more influx nor fracturing the shoe.</li>
+    <li>Shallow gas requires diverters (never shut-in), HPHT wells face dissolved gas in oil mud and choke hydrates, and relief wells kill unreachable blowouts from below.</li>
+  </ul>
+</section>
+
+<nav class="chapter-nav" aria-label="Chapter navigation"><a class="prev" href="drilling-ch10.html"><span class="label">Previous</span>Ch 10 · Evaluation</a><a class="next" href="drilling-ch12.html"><span class="label">Next</span>Ch 12 · Managing Drilling Operations</a></nav>
+  </main>
+</div>
+  <footer class="site-footer"><p>Personal study summary rewritten in English from Steve Devereux, <em>Drilling Technology in Nontechnical Language</em> (2nd ed., PennWell 2012). Original book figures are not reproduced. Not a substitute for the book.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>

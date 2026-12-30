@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ch 10 Evaluation — Héctor Oviedo Study Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-book="drilling">
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand-row"><a class="back-link" href="drilling.html">Back</a>
+      <a class="site-brand" href="index.html">Héctor Oviedo Study Guide</a></div>
+      <div class="search-wrap">
+        <label for="site-search">Search</label>
+        <input type="search" id="site-search" placeholder="Filter topics…" autocomplete="off">
+      </div>
+    </div>
+  <nav class="book-nav" aria-label="Books">
+        <a href="hyne.html" data-book="hyne">Hyne</a>
+        <a href="logging.html" data-book="logging">Well Logging</a>
+        <a href="drilling.html" data-book="drilling">Drilling Technology</a>
+  </nav>
+  <nav class="chapter-bar" aria-label="Drilling Technology chapters">
+        <a href="drilling-ch01.html">Ch 1</a>
+        <a href="drilling-ch02.html">Ch 2</a>
+        <a href="drilling-ch03.html">Ch 3</a>
+        <a href="drilling-ch04.html">Ch 4</a>
+        <a href="drilling-ch05.html">Ch 5</a>
+        <a href="drilling-ch06.html">Ch 6</a>
+        <a href="drilling-ch07.html">Ch 7</a>
+        <a href="drilling-ch08.html">Ch 8</a>
+        <a href="drilling-ch09.html">Ch 9</a>
+        <a href="drilling-ch10.html">Ch 10</a>
+        <a href="drilling-ch11.html">Ch 11</a>
+        <a href="drilling-ch12.html">Ch 12</a>
+        <a href="drilling-ch13.html">Ch 13</a>
+        <a href="drilling-ch14.html">Ch 14</a>
+        <a href="drilling-ch15.html">Ch 15</a>
+  </nav>
+</header>
+  <div class="chapter-layout">
+<aside class="toc-aside" aria-label="On this page"><h2>On this page</h2>
+<ol>
+  <li><a href="#why">Why this matters</a></li>
+  <li><a href="#evaluation-techniques">Evaluation Techniques</a></li>
+  <li><a href="#physical-sampling-surface">Physical Sampling at the Surface</a></li>
+  <li><a href="#physical-sampling-downhole">Physical Sampling Down Hole</a></li>
+  <li><a href="#electrical-logging">Electrical Logging</a></li>
+  <li><a href="#production-testing">Production Testing</a></li>
+  <li><a href="#data-automation">Why it matters for data / automation</a></li>
+  <li><a href="#key-terms">Glossary of terms</a></li>
+  <li><a href="#takeaways">Key takeaways</a></li>
+</ol>
+</aside>
+<main class="chapter-main">
+
+<h1>Ch 10 · Evaluation</h1>
+<p class="why-matters" id="why">Evaluation is how drilling turns a hole in the ground into hard geological and reservoir data—the exact measurements that feed petrophysics, reservoir simulation, and WITSML/LAS analytics pipelines.</p>
+
+<h2 id="evaluation-techniques">Evaluation Techniques</h2>
+
+<p>Subsurface evaluation spans four complementary categories: (1) <strong>physical sampling at the surface</strong> (cuttings and mud logging), (2) <strong>physical sampling down hole</strong> (coring and fluid/pressure sampling), (3) <strong>electrical logging</strong> (wireline, pipe-conveyed, or LWD), and (4) <strong>production testing</strong> (flowing the well to measure dynamic reservoir behavior).</p>
+
+<h2 id="physical-sampling-surface">Physical Sampling at the Surface</h2>
+
+<p>Examining <strong>drilled cuttings</strong> at the shale shakers gives the first physical look at formations. Assigning exact depth is imprecise because each particle rises at <code>Annular Velocity - Slip Velocity</code> (which varies with particle size/shape/density) and cuttings beds can slough off later; geologists calibrate sample depths against sudden <strong>ROP</strong> or <strong>torque</strong> changes. Released pore fluids also alter returning mud salinity or show visible oil.</p>
+<p>Wellsite geologists identify rocks and minerals using quick field tests: color, luster, transparency, crystal form, <strong>cleavage</strong>, <strong>Mohs hardness</strong> (1 = talc to 10 = diamond), <strong>dilute HCl acid test</strong> (limestone bubbles vigorously; dolomite bubbles weakly unless heated), clay swelling, grain sorting/roundness/sphericity, cementation, specific gravity (~2.5 average rock, &gt;3.5 metallic ores), mineralized fractures, and <strong>UV fluorescence</strong>—crude oil glows from brown (&lt;15° API) through orange/yellow/white/blue-white to violet (45° API; higher <strong>API gravity</strong> = lighter, lower-SG, more valuable oil).</p>
+<p><strong>Mud logging</strong> uses specialist contractors in a computerized wellsite cabin (streaming live to the supervisor and town office) to analyze cuttings/cavings and <strong>shows</strong>, record all key time- and depth-indexed drilling parameters (depth, ROP, WOB, RPM, torque, pump output/pressure, mud weight &amp; temp in/out, returning gas), and provide 24/7 early warnings of kicks, H2S, washouts, and wellbore instability.</p>
+
+<h2 id="physical-sampling-downhole">Physical Sampling Down Hole</h2>
+
+<ul>
+  <li><strong>Bottomhole coring</strong>: a doughnut-shaped PDC/diamond <strong>core bit</strong> and barrel recover an intact rock cylinder for lab permeability plug tests and MRI structure scans. Variants include <strong>sleeve coring</strong> (fiberglass/aluminum/rubber inner sleeve for loose rock), <strong>sponge coring</strong> (absorbs bleeding formation fluids), <strong>orientated coring</strong> (scratches orientation mark for directional permeability/bedding), and <strong>pressure coring</strong> (seals core at downhole pressure to keep light gas in solution—very expensive).</li>
+  <li><strong>Explosive sidewall coring</strong>: wireline gun fires up to 90 tethered hollow steel bullets into the borehole wall. Fast and cheap for porosity, lithology, and shows, but impact shatters fractures and bedding.</li>
+  <li><strong>Rotary sidewall coring</strong>: wireline mini-diamond drill cuts up to 50 undisturbed 0.94&quot; × 1.73&quot; rock plugs per run, preserving internal fractures.</li>
+  <li><strong>Pore fluid sampling and pressure testing</strong>: wireline tools like the <strong>MDT</strong> (Modular Dynamics Tester, successor to the RFT—nicknamed &#x27;Repeat Fishing Tool&#x27; because holding a probe against permeable rock for up to 30 minutes risks differential sticking) seal against the borehole wall to capture pure formation fluids and measure exact pore pressure and local permeability.</li>
+</ul>
+
+<h2 id="electrical-logging">Electrical Logging</h2>
+
+<p>Pioneered by Conrad and Marcel Schlumberger in France in 1927 (spontaneous potential), modern electrical logging combines multiple physics measurements:</p>
+<table>
+  <thead><tr><th>Tool Family</th><th>What It Measures &amp; How</th><th>Primary Uses</th></tr></thead>
+  <tbody>
+    <tr><td>Resistivity &amp; Induction</td><td>Direct electrode current (<strong>resistivity</strong>, needs conductive water-based mud) or induced coil current (<strong>induction</strong>, works in oil-based mud); <strong>microresistivity</strong> maps high-res borehole images.</td><td>Locate porous zones, formation boundaries, hydrocarbon vs. saltwater saturation, bedding dip, and fractures.</td></tr>
+    <tr><td>Sonic &amp; Downhole Seismic</td><td>Travel time of sound pulses through rock or casing; downhole seismic transmits one-way sound to surface hydrophones.</td><td>Rock density, compressive strength (bit selection), fractures, <strong>cement bond quality</strong> behind casing, casing ID/wear, and calibrating surface seismic.</td></tr>
+    <tr><td>Radioactivity (Gamma Ray &amp; Neutron)</td><td>Natural gamma rays (spectral GR identifies specific clay minerals; reads through casing for depth correlation) and neutron-bombardment response (hydrogen index).</td><td>Lithology/shale ID, depth tie-in, porosity, and hydrocarbon detection. Lost radioactive sources legally require recovery efforts.</td></tr>
+    <tr><td>Mechanical (Calipers &amp; FPI)</td><td>1-, 2-, or 4-arm open-hole <strong>calipers</strong>; 15+-arm casing calipers (Kinley); <strong>free-point indicator (FPI)</strong> measures pipe stretch/twist.</td><td>Hole enlargement, stress direction, exact cement volumes, casing wear, and locating stuck-pipe depth for an <strong>explosive backoff</strong>.</td></tr>
+    <tr><td>SP &amp; Temperature</td><td>Natural formation-to-surface voltage (<strong>spontaneous potential</strong>) and borehole temperature vs. depth.</td><td>Bed boundaries and <strong>BHST</strong> for cement slurry design.</td></tr>
+  </tbody>
+</table>
+<p><strong>Conveyance methods</strong>: conventional <strong>wireline</strong> (9/16&quot; armored multiconductor cable, 25,000–30,000 ft winch, up to ~50° inclination in smooth hole); <strong>drillpipe-conveyed</strong> (slim tools pumped/run through open-ended pipe or latched to bottom of drillpipe with a <strong>side entry sub</strong>) or <strong>coiled-tubing-conveyed</strong> for rough/high-angle holes; and <strong>logging while drilling (LWD)</strong> built into rugged drill collars (transmitting real-time via MWD mud pulses and storing high-res logs in downhole memory).</p>
+
+<h2 id="production-testing">Production Testing</h2>
+
+<p>Only flowing the well reveals <em>dynamic</em> reservoir behavior. In a <strong>production test</strong>, accurate downhole gauges record pressure over time while the well flows through a fixed orifice (<strong>choke</strong>) and is then shut in. The pressure drop from static reservoir pressure to flowing bottomhole pressure is <strong>drawdown</strong>; higher permeability reaches steady drawdown and builds back up faster upon shut-in (buildup curves are cleaner to analyze than unstable drawdown curves).</p>
+<p>Changing choke size launches a pressure wave through the reservoir that reflects off internal barriers, faults, or outer boundaries—a <strong>transient test</strong>. Plotting both <strong>pressure</strong> and the <strong>pressure derivative</strong> (rate of pressure change) on log-log axes exposes subtle reservoir geometries, wellbore damage (skin), deliverability, sand-production thresholds, and before/after <strong>stimulation</strong> effectiveness.</p>
+
+<aside class="callout callout-witsml" id="data-automation" role="note">
+  <p class="label">Why it matters for data / automation (added note)</p>
+  <ul>
+    <li>Mud-logging units are the original rig data historians—producing synchronized time- and depth-indexed WITSML streams (ROP, WOB, RPM, torque, mud gas, mud-in/out) that feed real-time operations centers (RTOCs) and Databricks lakehouses.</li>
+    <li>Combining LWD real-time mud-pulse data (low bandwidth) with post-trip downhole memory downloads (high resolution) and wireline LAS/DLIS files requires careful depth-matching (often via gamma-ray correlation).</li>
+    <li>Automated pressure-transient derivative matching and ML-based borehole-image fracture picking dramatically accelerate reservoir characterization decisions while high-cost offshore rigs wait on orders.</li>
+  </ul>
+</aside>
+
+<section class="key-terms" id="key-terms">
+  <h2>Glossary of terms</h2>
+  <dl>
+    <dt>Slip velocity</dt><dd>The downward settling speed of a rock cutting through drilling mud; net upward transport speed is annular velocity minus slip velocity.</dd>
+    <dt>API gravity</dt><dd>Petroleum density scale where 10° API equals freshwater (SG 1.0) and higher values (e.g., 45° API) represent lighter, more valuable crude.</dd>
+    <dt>Mud logging</dt><dd>Continuous surface monitoring and recording of cuttings, hydrocarbon shows, mud gas, and drilling parameters.</dd>
+    <dt>MDT (Modular Dynamics Tester)</dt><dd>A wireline formation-testing tool that seals a probe against the borehole wall to sample pore fluids and measure pressure/permeability.</dd>
+    <dt>Free-point indicator (FPI)</dt><dd>A wireline tool measuring tension stretch and torsional twist inside stuck drillpipe to find the deepest free connection for an explosive backoff.</dd>
+    <dt>Side entry sub</dt><dd>A drillpipe sub allowing wireline cable to exit from inside the drillpipe to the outside annulus during pipe-conveyed logging.</dd>
+    <dt>Drawdown</dt><dd>The pressure difference between static reservoir pressure and flowing bottomhole wellbore pressure.</dd>
+    <dt>Transient test</dt><dd>A dynamic well test analyzing pressure and pressure-derivative curves on log-log plots to map reservoir permeability, damage, and boundaries.</dd>
+  </dl>
+</section>
+
+<section class="learning-goals" id="takeaways">
+  <h2>Key takeaways</h2>
+  <ul>
+    <li>Surface cuttings and computerized mud logging provide continuous real-time geological and drilling telemetry—calibrated to exact depth via ROP/torque breaks.</li>
+    <li>Whole bottomhole cores (sleeve, sponge, orientated, pressure) and rotary sidewall cores give physical rock properties that logs alone cannot fully measure.</li>
+    <li>Electrical logging integrates resistivity/induction, sonic, radioactivity (GR/neutron), calipers, SP, and temperature—conveyed via wireline, drillpipe/CT, or LWD.</li>
+    <li>High-angle and unstable holes increasingly rely on LWD (real-time MWD telemetry plus downhole memory) to save rig time and enable geosteering.</li>
+    <li>Dynamic production and pressure-transient tests (especially shut-in buildup and log-log derivative curves) reveal true permeability, formation damage, and reservoir boundaries.</li>
+  </ul>
+</section>
+
+<nav class="chapter-nav" aria-label="Chapter navigation"><a class="prev" href="drilling-ch09.html"><span class="label">Previous</span>Ch 9 · Casing and Cementing</a><a class="next" href="drilling-ch11.html"><span class="label">Next</span>Ch 11 · Well Control</a></nav>
+  </main>
+</div>
+  <footer class="site-footer"><p>Personal study summary rewritten in English from Steve Devereux, <em>Drilling Technology in Nontechnical Language</em> (2nd ed., PennWell 2012). Original book figures are not reproduced. Not a substitute for the book.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>

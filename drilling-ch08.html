@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ch 8 Directional and Horizontal Drilling — Héctor Oviedo Study Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-book="drilling">
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand-row"><a class="back-link" href="drilling.html">Back</a>
+      <a class="site-brand" href="index.html">Héctor Oviedo Study Guide</a></div>
+      <div class="search-wrap">
+        <label for="site-search">Search</label>
+        <input type="search" id="site-search" placeholder="Filter topics…" autocomplete="off">
+      </div>
+    </div>
+  <nav class="book-nav" aria-label="Books">
+        <a href="hyne.html" data-book="hyne">Hyne</a>
+        <a href="logging.html" data-book="logging">Well Logging</a>
+        <a href="drilling.html" data-book="drilling">Drilling Technology</a>
+  </nav>
+  <nav class="chapter-bar" aria-label="Drilling Technology chapters">
+        <a href="drilling-ch01.html">Ch 1</a>
+        <a href="drilling-ch02.html">Ch 2</a>
+        <a href="drilling-ch03.html">Ch 3</a>
+        <a href="drilling-ch04.html">Ch 4</a>
+        <a href="drilling-ch05.html">Ch 5</a>
+        <a href="drilling-ch06.html">Ch 6</a>
+        <a href="drilling-ch07.html">Ch 7</a>
+        <a href="drilling-ch08.html">Ch 8</a>
+        <a href="drilling-ch09.html">Ch 9</a>
+        <a href="drilling-ch10.html">Ch 10</a>
+        <a href="drilling-ch11.html">Ch 11</a>
+        <a href="drilling-ch12.html">Ch 12</a>
+        <a href="drilling-ch13.html">Ch 13</a>
+        <a href="drilling-ch14.html">Ch 14</a>
+        <a href="drilling-ch15.html">Ch 15</a>
+  </nav>
+</header>
+  <div class="chapter-layout">
+<aside class="toc-aside" aria-label="On this page"><h2>On this page</h2>
+<ol>
+  <li><a href="#why">Why this matters</a></li>
+  <li><a href="#why-drill-directional">Why Drill Directional Wells?</a></li>
+  <li><a href="#directional-well-planning">Directional Well Planning</a></li>
+  <li><a href="#deviating-the-wellbore">Deviating the Wellbore</a></li>
+  <li><a href="#navigating-to-target">Navigating to the Target</a></li>
+  <li><a href="#directional-drilling-problems">Directional Drilling Problems</a></li>
+  <li><a href="#data-automation">Why it matters for data / automation</a></li>
+  <li><a href="#key-terms">Glossary of terms</a></li>
+  <li><a href="#takeaways">Key takeaways</a></li>
+</ol>
+</aside>
+<main class="chapter-main">
+
+<h1>Ch 8 · Directional and Horizontal Drilling</h1>
+<p class="why-matters" id="why">Modern upstream drilling is overwhelmingly directional and horizontal—and rotary steerables linked to LWD sensors represent one of the earliest real-world examples of closed-loop downhole automation.</p>
+
+<h2 id="why-drill-directional">Why Drill Directional Wells?</h2>
+
+<p>Although a deviated well costs more than a vertical well to the same depth, it lowers total project cost or enables otherwise impossible targets:</p>
+<ul>
+  <li><strong>Single surface location for multiple wells</strong>: clustering 30+ wells onto one offshore platform or onshore pad cuts facility and operating costs.</li>
+  <li><strong>Salt dome drilling</strong>: steering around troublesome salt domes rather than through them.</li>
+  <li><strong>Multiple exploration targets from one wellbore</strong>: cementing back and sidetracking to appraise separate reservoir compartments.</li>
+  <li><strong>Onshore-to-offshore extended reach</strong>: reaching offshore reserves from land (e.g., Wytch Farm, UK). An <strong>extended reach well (ERW)</strong> has horizontal displacement ≥2× its vertical depth.</li>
+  <li><strong>Optimum reservoir orientation</strong>: intersecting vertical fractures or maximizing contact along high-permeability zones.</li>
+  <li><strong>Remedial sidetracks</strong> (bypassing stuck pipe or re-entering old wells) and <strong>relief wells</strong> (intercepting a blowing well to kill it from below, as in the 2010 Deepwater Horizon blowout).</li>
+</ul>
+
+<h2 id="directional-well-planning">Directional Well Planning</h2>
+
+<p>Geologists define targets (circles, rectangles, cylinders, or geosteered roof horizons), and drilling engineers design the lowest-cost path—most simply a <strong>J-shaped (build-and-hold)</strong> profile plotted on <strong>plan view</strong> (from above) and <strong>vertical section</strong> (side view). Aiming for the near edge of a target area reduces inclination and footage, and lets corrections <em>build</em> angle (adding WOB without sacrificing ROP) rather than <em>drop</em> angle (which cuts WOB and slows drilling).</p>
+<p>Curvature is measured as <strong>dogleg severity (DLS)</strong> in degrees per 100 ft (or per 30 m). High DLS shallow in the hole is dangerous because heavy drillpipe tension below the bend presses pipe hard against the wall, causing wear, fatigue, and stuck pipe. Even &#x27;vertical&#x27; wells drift or spiral when crossing dipping beds, so directional control matters everywhere.</p>
+
+<h2 id="deviating-the-wellbore">Deviating the Wellbore</h2>
+
+<p>Steering requires creating a controlled <strong>side force</strong> at the bit using one of five methods:</p>
+<table>
+  <thead><tr><th>Method</th><th>How It Works</th><th>Strengths &amp; Limitations</th></tr></thead>
+  <tbody>
+    <tr><td>Jetting</td><td>One large nozzle + two small nozzles on a tricone bit; pump hard without rotating to wash out a 5–6 ft pocket, then drill ahead; repeat to ~12°.</td><td>Fastest and cheapest kickoff in soft rock; fails once rock is too firm.</td></tr>
+    <tr><td>Whipstock</td><td>A steel wedge set in open hole or inside casing (using a metal-cutting mill) that forces the bit/mill sideways out of the old bore.</td><td>Proven for casing exits/sidetracks; requires extra trips in open hole.</td></tr>
+    <tr><td>Steerable motor</td><td>Mud-driven downhole motor with an adjustable bend (0°–&lt;2°) and stabilizers; <strong>slide</strong> (no string rotation) to curve, <strong>rotate</strong> drillstring to drill straight.</td><td>Versatile and widely used; above ~60° inclination, sliding friction and cuttings beds become severe, and slide/rotate switching creates small doglegs.</td></tr>
+    <tr><td>Rotary drilling assemblies</td><td>Positioned full- or undergauge stabilizers exploit drill-collar sag: <strong>build</strong> (near-bit stabilizer fulcrum, needs &gt;12°), <strong>drop / pendulum</strong> (no NB stab, 60–90 ft collar sag—tends to wander), or <strong>tangent / packed / stiff</strong> (locked stabilizers for high-WOB straight drilling; naturally builds slightly and walks right).</td><td>Low tool cost and continuous rotation improves hole cleaning; less flexible than motors or RSS.</td></tr>
+    <tr><td>Rotary steerable system (RSS)</td><td>Computer-controlled pad/blade tool right above the bit (e.g., PowerDrive) that pushes off the hole wall while the entire drillstring rotates continuously; receives mud-pulse commands from surface or direct LWD signals.</td><td>Drills smooth curves, cuts drag, keeps cuttings stirred up, enables ultra-long horizontals/ERWs; expensive (&gt;$20k/day, &gt;$30k/day with LWD).</td></tr>
+  </tbody>
+</table>
+
+<h2 id="navigating-to-target">Navigating to the Target</h2>
+
+<p>Every survey station records <strong>measured depth (MD)</strong>, <strong>inclination</strong>, and <strong>azimuth</strong> (magnetic north converted to grid north, or geographic north for gyros). Surveying tools include <strong>magnetic single shot</strong>, <strong>magnetic multishot</strong>, <strong>gyro multishot (GMS)</strong> (an order of magnitude more accurate in azimuth and immune to magnetic interference/casing), and <strong>MWD</strong> (real-time collar-mounted sensors).</p>
+<p>Station-to-station coordinates (TVD, N/S, E/W) are computed via the industry-standard <strong>minimum curvature</strong> method, assuming a smooth circular arc between surveys. On multi-well pads/platforms, <strong>spider plots</strong> (plan-view overlays of all wells) prevent wellbore collisions. <strong>Multilateral wells</strong> branch several side bores from one mother bore to drain multiple zones economically. In <strong>geosteering</strong>, LWD sensors (e.g., gamma ray detecting radioactive roof shale) can even command an RSS directly downhole to track the reservoir roof without waiting for surface instructions.</p>
+
+<h2 id="directional-drilling-problems">Directional Drilling Problems</h2>
+
+<ul>
+  <li><strong>Hole cleaning</strong>: above ~45° inclination, cuttings settle on the low side into beds that can avalanche downhole. Continuous pipe rotation (possible with RSS, impossible while sliding a motor) is critical to stir cuttings back into the mud stream.</li>
+  <li><strong>Stuck pipe</strong>: uncleaned cuttings beds pack off around the drillstring, blocking circulation and locking the pipe.</li>
+  <li><strong>Wellbore stability</strong>: as inclination rises toward horizontal, the contrast between maximum and minimum borehole-wall stresses widens, increasing breakout and collapse risk.</li>
+  <li><strong>Logging</strong>: wireline tools struggle past ~50°–60° inclination (especially in rough holes), requiring drillpipe-conveyed logging or LWD.</li>
+</ul>
+
+<aside class="callout callout-witsml" id="data-automation" role="note">
+  <p class="label">Why it matters for data / automation (added note)</p>
+  <ul>
+    <li>Rotary steerable systems linked directly to LWD sensors (downhole closed-loop geosteering) are a textbook example of physical AI in drilling—and modern automated directional drilling extends this with surface slide-drilling advisors and auto-driller trajectory controllers.</li>
+    <li>Anti-collision calculations across multi-well pads require high-accuracy survey databases (with ellipses of uncertainty) stored and queried continuously via WITSML trajectory objects.</li>
+    <li>Torque-and-drag models driven by real-time hookload, surface torque, and DLS data detect cuttings-bed buildup and impending pack-off long before the pipe gets stuck.</li>
+  </ul>
+</aside>
+
+<section class="key-terms" id="key-terms">
+  <h2>Glossary of terms</h2>
+  <dl>
+    <dt>Extended reach well (ERW)</dt><dd>A directional well whose horizontal displacement is at least twice its true vertical depth.</dd>
+    <dt>Dogleg severity (DLS)</dt><dd>The rate of change in wellbore direction (inclination and/or azimuth), measured in degrees per 100 ft or 30 m.</dd>
+    <dt>Whipstock</dt><dd>A steel wedge placed in open hole or casing to deflect a bit or mill sideways into a new borehole.</dd>
+    <dt>Slide drilling</dt><dd>Drilling with a steerable mud motor without rotating the drillstring so the bent housing curves the hole.</dd>
+    <dt>Rotary steerable system (RSS)</dt><dd>A computer-controlled downhole steering tool that deviates the well smoothly while the entire drillstring rotates continuously.</dd>
+    <dt>Minimum curvature method</dt><dd>The industry-standard mathematical method for computing 3-D wellbore coordinates by fitting a circular arc between survey points.</dd>
+    <dt>Spider plot</dt><dd>A plan-view map plotting all wells radiating from a single pad or platform to manage anti-collision risk.</dd>
+    <dt>Multilateral well</dt><dd>A well with multiple branch wellbores drilled out from a single main (&#x27;mother&#x27;) wellbore.</dd>
+  </dl>
+</section>
+
+<section class="learning-goals" id="takeaways">
+  <h2>Key takeaways</h2>
+  <ul>
+    <li>Directional wells justify their higher drilling cost by consolidating surface facilities, bypassing salt domes, reaching offshore reserves from shore, and maximizing reservoir contact.</li>
+    <li>High dogleg severity shallow in the hole creates severe pipe-to-wall side forces, wear, and stuck-pipe risk.</li>
+    <li>Steerable motors curve by sliding (risking cuttings beds and doglegs above 60°); rotary steerable systems steer while rotating continuously for smooth, clean, ultra-long horizontals.</li>
+    <li>Minimum curvature turns MD, inclination, and azimuth surveys into 3-D well paths; gyro surveys beat magnetic tools on azimuth accuracy.</li>
+    <li>Above ~45° inclination, low-side cuttings beds, increased borehole stress contrast, and wireline logging limits become major engineering constraints.</li>
+  </ul>
+</section>
+
+<nav class="chapter-nav" aria-label="Chapter navigation"><a class="prev" href="drilling-ch07.html"><span class="label">Previous</span>Ch 7 · Drilling Fluids</a><a class="next" href="drilling-ch09.html"><span class="label">Next</span>Ch 9 · Casing and Cementing</a></nav>
+  </main>
+</div>
+  <footer class="site-footer"><p>Personal study summary rewritten in English from Steve Devereux, <em>Drilling Technology in Nontechnical Language</em> (2nd ed., PennWell 2012). Original book figures are not reproduced. Not a substitute for the book.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>

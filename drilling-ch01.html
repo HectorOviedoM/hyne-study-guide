@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ch 1 Drilling Geology — Héctor Oviedo Study Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-book="drilling">
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand-row"><a class="back-link" href="drilling.html">Back</a>
+      <a class="site-brand" href="index.html">Héctor Oviedo Study Guide</a></div>
+      <div class="search-wrap">
+        <label for="site-search">Search</label>
+        <input type="search" id="site-search" placeholder="Filter topics…" autocomplete="off">
+      </div>
+    </div>
+  <nav class="book-nav" aria-label="Books">
+        <a href="hyne.html" data-book="hyne">Hyne</a>
+        <a href="logging.html" data-book="logging">Well Logging</a>
+        <a href="drilling.html" data-book="drilling">Drilling Technology</a>
+  </nav>
+  <nav class="chapter-bar" aria-label="Drilling Technology chapters">
+        <a href="drilling-ch01.html">Ch 1</a>
+        <a href="drilling-ch02.html">Ch 2</a>
+        <a href="drilling-ch03.html">Ch 3</a>
+        <a href="drilling-ch04.html">Ch 4</a>
+        <a href="drilling-ch05.html">Ch 5</a>
+        <a href="drilling-ch06.html">Ch 6</a>
+        <a href="drilling-ch07.html">Ch 7</a>
+        <a href="drilling-ch08.html">Ch 8</a>
+        <a href="drilling-ch09.html">Ch 9</a>
+        <a href="drilling-ch10.html">Ch 10</a>
+        <a href="drilling-ch11.html">Ch 11</a>
+        <a href="drilling-ch12.html">Ch 12</a>
+        <a href="drilling-ch13.html">Ch 13</a>
+        <a href="drilling-ch14.html">Ch 14</a>
+        <a href="drilling-ch15.html">Ch 15</a>
+  </nav>
+</header>
+  <div class="chapter-layout">
+<aside class="toc-aside" aria-label="On this page"><h2>On this page</h2>
+<ol>
+  <li><a href="#why">Why this matters</a></li>
+  <li><a href="#origins-of-rock">Origins of Rock</a></li>
+  <li><a href="#plate-tectonics">Plate Tectonics</a></li>
+  <li><a href="#lithology">Lithology</a></li>
+  <li><a href="#rock-strengths-and-stresses">Rock Strengths and Stresses</a></li>
+  <li><a href="#hydrostatic-pressure">Hydrostatic Pressure Imposed by a Fluid</a></li>
+  <li><a href="#geological-input">Geological Input to Drilling Wells</a></li>
+  <li><a href="#data-automation">Why it matters for data / automation</a></li>
+  <li><a href="#key-terms">Glossary of terms</a></li>
+  <li><a href="#takeaways">Key takeaways</a></li>
+</ol>
+</aside>
+<main class="chapter-main">
+
+<h1>Ch 1 · Drilling Geology</h1>
+<p class="why-matters" id="why">Every drilling decision—mud chemistry, bit choice, casing depths, and well control margins—starts with the rocks being penetrated and the fluid pressures inside them.</p>
+
+<h2 id="origins-of-rock">Origins of Rock</h2>
+
+<p>Rocks are grouped into three main families that continuously recycle through the rock cycle (first outlined by James Hutton in 1795):</p>
+<ul>
+  <li><strong>Igneous rocks</strong> (such as granite and basalt) form when molten rock (magma) cools and solidifies.</li>
+  <li><strong>Sedimentary rocks</strong> form when weather, water, wind, or ice erode existing rocks into particles (<strong>weathering</strong>), transport them, and deposit them in layers (<strong>sediments</strong>). High-energy environments (fast rivers) drop large grains first; low-energy environments (lakes, swamps, deep water) drop fine clays. Over millions of years of burial under heat and pressure, chemical changes (<strong>diagenesis</strong>) or mineral bonding between grains (<strong>cementation</strong>) turn sediments into solid rock.</li>
+  <li><strong>Metamorphic rocks</strong> form when existing igneous or sedimentary rocks are physically transformed by intense heat and pressure without fully melting.</li>
+</ul>
+<p>Sediments can also be <strong>chemical</strong> (thick salt beds left behind when salty seas evaporate) or <strong>biological</strong> (fossilized coral reefs, coal). In most basins, sedimentary layers sit atop igneous and metamorphic <strong>basement rock</strong> and can range from zero thickness to 50,000 ft (15,000 m).</p>
+
+<h2 id="plate-tectonics">Plate Tectonics</h2>
+
+<p>Earth&#x27;s solid crust consists of seven major tectonic plates and many smaller plates floating on molten rock beneath, moving at 1.3 to 17.2 cm/year. Plates diverge (creating new crust), converge (one sliding under another, building mountains and volcanoes), or slide past one another.</p>
+<p>Near active plate boundaries, rocks experience elevated, unequal stresses that destabilize drilled holes. Plate motion folds, tilts, and breaks rock layers into <strong>faults</strong>:</p>
+<ul>
+  <li><strong>Thrust fault</strong>: lateral compression pushes rock upward; a vertical well crossing it sees part of the rock sequence repeated.</li>
+  <li><strong>Normal fault</strong>: stretching pulls rock apart; a well crossing it sees part of the rock sequence missing.</li>
+  <li><strong>Unconformity</strong>: uplifted rocks are eroded at the surface and later buried by new sediments, leaving a gap in the geological record.</li>
+</ul>
+
+<h2 id="lithology">Lithology</h2>
+
+<p><strong>Lithology</strong> describes a rock&#x27;s physical makeup—mineral composition, grain size, color, and texture. Four sedimentary rock groups dominate drilling:</p>
+<table>
+  <thead><tr><th>Rock Type</th><th>Share / Makeup</th><th>Key Drilling Challenges</th></tr></thead>
+  <tbody>
+    <tr><td>Shales</td><td>~75% of sedimentary rocks; layered clay minerals deposited in still water</td><td>Cause ~90% of geology-related drilling problems. Reactive shales absorb water from water-based mud, swell into soft sticky putty, and can stick the drillstring unless chemically inhibited.</td></tr>
+    <tr><td>Sandstones</td><td>Quartz grains held together by natural mineral cement</td><td>Weakly cemented sand falls apart during drilling and can produce sand into surface equipment. Strongly cemented sand is abrasive and wears drill bits rapidly. Clays inside pores can swell and block flow.</td></tr>
+    <tr><td>Carbonates (limestones &amp; dolomites)</td><td>~13% of sedimentary rocks; calcium/magnesium carbonate, often fossiliferous</td><td>Brittle and frequently fractured—great for high production rates, but prone to severe drilling-fluid losses (sometimes requiring foam drilling). Chert (flint) nodules have razor edges that break bit teeth.</td></tr>
+    <tr><td>Evaporites (salts)</td><td>Precipitated from evaporating seawater (least soluble first, K/Mg salts last)</td><td>Highly soluble K/Mg salts dissolve even in NaCl-saturated mud, enlarging the hole. Salt can creep/flow like a glacier, crushing casing or gripping the bit (requiring freshwater sweeps). Rising salt domes form major traps (e.g., Gulf of Mexico).</td></tr>
+  </tbody>
+</table>
+
+<h2 id="rock-strengths-and-stresses">Rock Strengths and Stresses</h2>
+
+<p>Rocks are strong under <strong>compression</strong> (especially perpendicular to bedding) but weak under <strong>tension</strong> (pulling apart). High compressive strength makes a rock harder to drill, yet more stable once drilled.</p>
+<p>Buried rock experiences <strong>overburden</strong> (vertical weight of overlying rock) and horizontal stresses. Any stress state can be resolved into three mutually perpendicular <strong>principal stresses</strong>: greatest (<strong>σ1</strong>), intermediate (<strong>σ2</strong>), and least (<strong>σ3</strong>). In geologists&#x27; convention, compressive stress is positive. Normally σ1 is vertical and σ2 ≈ σ3 are horizontal; in tectonically active regions, unequal horizontal stresses cause the borehole wall to fail perpendicular to the highest stress, making the hole oval or eye-shaped.</p>
+<p><strong>Fracture pressure</strong> is the fluid pressure inside the borehole that causes tensile failure and splits the rock open. Because rock has little tensile strength, fracture pressure is closely governed by the minimum compressive stress (σ3) and generally increases with depth.</p>
+
+<h2 id="hydrostatic-pressure">Hydrostatic Pressure Imposed by a Fluid</h2>
+
+<p>Fluids exert pressure in all directions. In a vertical column, <strong>hydrostatic pressure</strong> increases linearly with vertical depth to support the weight of the fluid above. This rate of increase is the <strong>pressure gradient</strong>: fresh water is <strong>0.433 psi/ft</strong> and normal formation saltwater averages <strong>0.465 psi/ft</strong> (so at 10,000 ft TVD, normal pore pressure is ~4,650 psi).</p>
+<p>A formation is <strong>overpressured</strong> when its pore pressure exceeds normal for its depth—requiring both an impermeable pressure-tight barrier above it and a pressure-generating mechanism. If formation pore pressure exceeds the drilling mud&#x27;s hydrostatic pressure, formation fluids enter the wellbore and push mud upward—a <strong>kick</strong>. The crew must seal the well with the <strong>blowout preventer (BOP)</strong> and circulate heavier mud to <strong>kill the well</strong>. An uncontrolled kick becomes a <strong>blowout</strong>.</p>
+
+<h2 id="geological-input">Geological Input to Drilling Wells</h2>
+
+<p>Before drilling, geologists use seismic surveys, regional history, and nearby <strong>offset wells</strong> to deliver two vital planning inputs: a predicted <strong>lithologic column</strong> (formations, faults, unconformities) and a <strong>pore pressure / fracture pressure prediction</strong> versus depth.</p>
+<p>Drilling engineers verify these predictions against offset-well data and use the safe window between pore pressure and fracture pressure to select <strong>casing points</strong>—the depths where drilling stops to cement steel <strong>casing</strong> in place. The rock at each casing point must be strong enough to withstand all pore pressures down to the next casing point (plus a safety margin) so the hole will not fracture if the BOP is closed during a kick.</p>
+
+<aside class="callout callout-witsml" id="data-automation" role="note">
+  <p class="label">Why it matters for data / automation (added note)</p>
+  <ul>
+    <li>Pore-pressure and fracture-gradient profiles are key depth-indexed reference curves in WITSML well-planning datasets; real-time automated drilling systems compare measured downhole pressures (ECD/PWD) against this safe mud-weight window to prevent kicks and lost circulation.</li>
+    <li>Caliper logs (measuring borehole diameter in two axes) provide direct data on unequal horizontal stresses (breakouts) and salt washouts, feeding geomechanical models for automated wellbore-stability alerts.</li>
+    <li>Offset-well lithology and drilling-problem databases (shale swelling, chert damage, salt creep) are prime training inputs for AI-assisted well planning and real-time formation-top detection.</li>
+  </ul>
+</aside>
+
+<section class="key-terms" id="key-terms">
+  <h2>Glossary of terms</h2>
+  <dl>
+    <dt>Diagenesis</dt><dd>Chemical and physical changes that convert buried sediments into sedimentary rock under pressure and temperature.</dd>
+    <dt>Lithology</dt><dd>The physical description of a rock based on mineral composition, grain size, color, and texture.</dd>
+    <dt>Overburden</dt><dd>The vertical weight of all overlying rock layers acting on a buried formation.</dd>
+    <dt>Principal stresses (σ1, σ2, σ3)</dt><dd>Three mutually perpendicular stress planes (maximum, intermediate, minimum) representing the stress state in a rock.</dd>
+    <dt>Hydrostatic pressure</dt><dd>Pressure exerted by a static column of fluid, equal to fluid pressure gradient times true vertical depth.</dd>
+    <dt>Pore pressure / Fracture pressure</dt><dd>Pore pressure is the fluid pressure inside rock pores; fracture pressure is the wellbore pressure at which the rock splits open.</dd>
+    <dt>Kick / Blowout</dt><dd>A kick is an unintended influx of formation fluid into the wellbore; an uncontrolled kick reaching surface is a blowout.</dd>
+    <dt>Casing point</dt><dd>The planned depth at which drilling pauses to run and cement a string of steel casing.</dd>
+  </dl>
+</section>
+
+<section class="learning-goals" id="takeaways">
+  <h2>Key takeaways</h2>
+  <ul>
+    <li>Shales make up ~75% of sedimentary rocks and cause ~90% of geology-related drilling problems—mostly because reactive clays absorb water and swell.</li>
+    <li>Carbonates bring lost-circulation and chert bit-damage risks; evaporites (salts) bring washout and plastic salt-flow hazards.</li>
+    <li>Rock is strong in compression and weak in tension, so fracture pressure sits close to the minimum principal stress (σ3).</li>
+    <li>Safe drilling keeps mud hydrostatic pressure above pore pressure (to prevent kicks) and below fracture pressure (to prevent breaking the formation).</li>
+    <li>Geologists&#x27; lithology, pore-pressure, and fracture-pressure forecasts directly dictate where casing strings are set.</li>
+  </ul>
+</section>
+
+<nav class="chapter-nav" aria-label="Chapter navigation"><a class="next" href="drilling-ch02.html"><span class="label">Next</span>Ch 2 · Oil and Gas Reservoir Formation</a></nav>
+  </main>
+</div>
+  <footer class="site-footer"><p>Personal study summary rewritten in English from Steve Devereux, <em>Drilling Technology in Nontechnical Language</em> (2nd ed., PennWell 2012). Original book figures are not reproduced. Not a substitute for the book.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
